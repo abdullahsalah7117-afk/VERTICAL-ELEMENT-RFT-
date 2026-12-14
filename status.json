@@ -1,8 +1,8 @@
 {
-    "issued":  "2026-12-14 19:51:50",
+    "issued":  "2026-12-14 19:59:18",
     "message":  "",
     "allowed":  [
-
+                    "5601-F8E6-F307-CC93"
                 ],
-    "signature":  "O9XcudX/2w0fTllo1AEBZuGtOKwQoJ3pt/KCYDhqOzJYb3AURF42sFIBgSRw79Ms+pU/PvXbH5iYas8MJ0j6l1OMcyinBZmHjyUc6TQ2TNmYQ5GPx07PiLnn+G/IsbPJC6ifIDvsqsLvmz/eW0dJw4SO1tEG7O88OYjuxEfq8yWbWxMoGNr2btaAidc7Y7cRnz8AqU+TV4evmLzY5orgw44hz5Ub7UwgLObf24zF9ZwGNc+lAeZl85BLM6hY3NbG7JCg++ZFA9onhpwBDDyo3dlPu9T4xPXAzlEg+sxI3ULoRTAp20boPENqWeFVItv6a4yqMoDTRV/Ifm2Fsrexiw=="
+    "signature":  "i6ef0OXVbuMYz/MJ98GS31Bt91rtL/QNfDxJc4ebWZ5OP0ySvs/BQXpjQL1bU7RntzSe/eRv2jYaxV59NLBYzppA2v3FrO1NdSj169b3KtEprnI4SqJbK+Ig0HDEPhPe+hUFCCt20NEO/euUMA9AMLH1rfEGRoQ/u5kRViC/o62mNWxVorLOHCD2fZZIeVDh67FPoMP/mYFtho3Xo9K/ZbPQn2fTG7PnA58u8999pqyBmnFUIqub+/xsBIWpQUPHzFzkvaX3IC6II1Ix3BMWbnmNjrJJfxtU1b/U9Xdf3bLZ4WT+ha0vj9gK52E9jll99r86OEQRNLdXE1s9341jzg=="
 }
